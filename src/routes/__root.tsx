@@ -76,10 +76,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "description", content: "A family-driven agribusiness in Eldoret, Kenya — orchards, livestock, apiculture, seedlings, education and tokenized farming." },
       { name: "author", content: "Edenridge Farm" },
       { property: "og:title", content: "Edenridge Farm — A Farm of Abundance" },
-      { property: "og:description", content: "Growing abundance. Sharing knowledge." },
+      { property: "og:description", content: "A family-driven agribusiness in Eldoret, Kenya — orchards, livestock, apiculture, seedlings, education and tokenized farming." },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Edenridge Farm" },
       { name: "twitter:card", content: "summary" },
+      { name: "twitter:title", content: "Edenridge Farm — A Farm of Abundance" },
+      { name: "twitter:description", content: "A family-driven agribusiness in Eldoret, Kenya — orchards, livestock, apiculture, seedlings, education and tokenized farming." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/887f58e2-f7f1-47bc-baff-aae5c12052de/id-preview-7204ba42--86796f91-b5dc-4422-a951-432f3614266d.lovable.app-1780000548054.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/887f58e2-f7f1-47bc-baff-aae5c12052de/id-preview-7204ba42--86796f91-b5dc-4422-a951-432f3614266d.lovable.app-1780000548054.png" },
     ],
     links: [
       {
